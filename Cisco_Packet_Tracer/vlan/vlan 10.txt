@@ -1,0 +1,21 @@
+vlan 10
+name IT
+vlan 20
+name HRM
+exit
+
+
+interface range  Fa0/1-7
+switchport mode access
+switchport access vlan 10
+exit
+
+interface range Gig0/1
+switchport mode access
+switchport access vlan 10
+exit
+
+interface range  Fa0/8-10
+switchport mode access
+switchport access vlan 20
+exit
